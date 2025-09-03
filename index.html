@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mukkanti Shivaprasad Reddy | Full Stack Developer & Data Scientist</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #4e73df;
+            --secondary-color: #6f42c1;
+            --dark-color: #2e3a59;
+            --light-color: #f8f9fc;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .navbar {
+            background-color: var(--dark-color);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .navbar-brand, .nav-link {
+            color: white !important;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            padding: 100px 0;
+            margin-bottom: 50px;
+        }
+        
+        .section-title {
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: var(--primary-color);
+        }
+        
+        .skill-item {
+            margin-bottom: 15px;
+        }
+        
+        .progress {
+            height: 10px;
+            border-radius: 5px;
+        }
+        
+        .project-card {
+            transition: transform 0.3s ease;
+            margin-bottom: 30px;
+            height: 100%;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .certification-item {
+            padding: 15px;
+            border-left: 3px solid var(--primary-color);
+            margin-bottom: 20px;
+            background-color: var(--light-color);
+        }
+        
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 30px 0;
+        }
+        
+        .social-links a {
+            color: white;
+            margin-right: 15px;
+            font-size: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Shivaprasad Reddy</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#education">Education</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#certifications">Certifications</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold">Mukkanti Shivaprasad Reddy</h1>
+            <p class="lead">Full Stack Developer & Data Scientist</p>
+            <p class="mb-4">B.Tech in Artificial Intelligence and Data Science | CGPA: 9.6/10</p>
+            <a href="#contact" class="btn btn-light btn-lg mt-3">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <p class="lead">
+                        Highly motivated and results-driven B.Tech. student with expertise in both <strong>Full-Stack Development</strong> and <strong>Data Science</strong>, backed by certifications from <strong>IBM</strong> and <strong>Infosys</strong>. A published author with hands-on experience in building and deploying innovative projects.
+                    </p>
+                    <p>
+                        Seeking a challenging role to apply technical skills and contribute to impactful solutions in the fields of web development and data science.
+                    </p>
+                    <div class="mt-4">
+                        <a href="https://www.linkedin.com/in/shiva-prasad-reddy-mukkanti-2551312a5" target="_blank" class="btn btn-primary me-2">
+                            <i class="fab fa-linkedin me-1"></i> LinkedIn
+                        </a>
+                        <a href="https://github.com/mukkantishiva" target="_blank" class="btn btn-dark me-2">
+                            <i class="fab fa-github me-1"></i> GitHub
+                        </a>
+                        <a href="mailto:mukkantishivaprasadreddy@gmail.com" class="btn btn-success">
+                            <i class="fas fa-envelope me-1"></i> Email Me
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4 class="mb-4">Programming Languages</h4>
+                    <div class="skill-item">
+                        <p class="mb-1">Python</p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <p class="mb-1">JavaScript</p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <p class="mb-1">Java</p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <p class="mb-1">HTML5/CSS3</p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    
+                    <h4 class="my-4">Front-End Technologies</h4>
+                    <div class="skill-item">
+                        <p class="mb-1">Tailwind CSS</p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <p class="mb-1">Bootstrap</p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <h4 class="mb-4">Back-End Technologies</h4>
+                    <div class="skill-item">
+                        <p class="mb-1">Node.js</p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <p class="mb-1">Express.js</p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <p class="mb-1">Flask</p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <p class="mb-1">REST APIs</p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    
+                    <h4 class="my-4">Data Science & Databases</h4>
+                    <div class="skill-item">
+                        <p class="mb-1">NumPy, Pandas, Scikit-learn</p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <p class="mb-1">TensorFlow, Keras, CNN</p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <p class="mb-1">MongoDB</p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <p class="mb-1">MySQL</p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card project-card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Secure College Online Voting System</h5>
+                            <p class="card-text">Architected a full-stack online voting platform with a custom authentication system to ensure data integrity and prevent unauthorized access.</p>
+                            <span class="badge bg-primary">Full-Stack</span>
+                            <span class="badge bg-secondary">Security</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card project-card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">College Chatbot Application</h5>
+                            <p class="card-text">Engineered a dynamic full-stack chatbot with a user-friendly front end using HTML, CSS, and JavaScript, and a back-end logic to process user queries.</p>
+                            <span class="badge bg-primary">Full-Stack</span>
+                            <span class="badge bg-info">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card project-card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Automated Cancer Detection</h5>
+                            <p class="card-text">Built a web-based tool using Streamlit that runs a trained machine learning model on medical images for automated cancer detection.</p>
+                            <span class="badge bg-success">Data Science</span>
+                            <span class="badge bg-info">Python</span>
+                            <span class="badge bg-warning">Streamlit</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card project-card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Image Captioning Detection</h5>
+                            <p class="card-text">Developed a full-stack web application using Python and Flask/Django to serve a deep learning model that generates descriptive captions for uploaded images.</p>
+                            <span class="badge bg-primary">Full-Stack</span>
+                            <span class="badge bg-success">Deep Learning</span>
+                            <span class="badge bg-info">Python</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="card mb-4">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between">
+                                <h5 class="card-title">B.Tech in Artificial Intelligence and Data Science</h5>
+                                <span class="text-primary">Expected 2026</span>
+                            </div>
+                            <h6 class="card-subtitle mb-2 text-muted">Dhanalakshmi Srinivasan University</h6>
+                            <p class="card-text">CGPA: 9.6/10.0 (till 5th Semester)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card mb-4">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between">
+                                <h5 class="card-title">Intermediate (MPC)</h5>
+                                <span class="text-primary">2020-2022</span>
+                            </div>
+                            <h6 class="card-subtitle mb-2 text-muted">Sri Chaitanya Junior Kalasala</h6>
+                            <p class="card-text">Percentage: 98.3%</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between">
+                                <h5 class="card-title">SSC</h5>
+                                <span class="text-primary">2020</span>
+                            </div>
+                            <h6 class="card-subtitle mb-2 text-muted">Bhashyam Techno School</h6>
+                            <p class="card-text">CGPA: 10/10</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Certifications & Achievements</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="certification-item">
+                        <h5>Published Research Paper</h5>
+                        <p>"CNN Based Automated Cancer Detection" in the IRO Journal</p>
+                    </div>
+                    
+                    <div class="certification-item">
+                        <h5>International Study Trip</h5>
+                        <p>Selected for an international immersion study trip on AI and Cybersecurity in Malaysia, certified by UCSI University</p>
+                    </div>
+                    
+                    <div class="certification-item">
+                        <h5>Full Stack Developer</h5>
+                        <p>IBM via Coursera (2023-2024)</p>
+                    </div>
+                    
+                    <div class="certification-item">
+                        <h5>Python for Data Science</h5>
+                        <p>Infosys Springboard (2025)</p>
+                    </div>
+                    
+                    <div class="certification-item">
+                        <h5>AI and NLP Certified</h5>
+                        <p>Infosys Springboard (2025)</p>
+                    </div>
+                    
+                    <div class="certification-item">
+                        <h5>Probability and Statistics for Data Science</h5>
+                        <p>Infosys Springboard (2025)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="row">
+                <div class="col-md-8 mx-auto">
+                    <div class="card">
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Let's Connect</h4>
+                            <p class="card-text">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+                            <div class="my-4">
+                                <p><i class="fas fa-phone me-2"></i> +91 8886112258</p>
+                                <p><i class="fas fa-envelope me-2"></i> mukkantishivaprasadreddy@gmail.com</p>
+                            </div>
+                            <div class="social-links">
+                                <a href="https://www.linkedin.com/in/shiva-prasad-reddy-mukkanti-2551312a5" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/mukkantishiva" target="_blank"><i class="fab fa-github"></i></a>
+                                <a href="mailto:mukkantishivaprasadreddy@gmail.com"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <p>&copy; 2025 Mukkanti Shivaprasad Reddy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
